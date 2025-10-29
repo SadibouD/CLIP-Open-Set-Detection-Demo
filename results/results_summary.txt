@@ -1,0 +1,11 @@
+CLIP Zero-Shot Object Recognition
+Image : ./data/roue_dentee.jpg
+
+Prédiction principale : a photo of an industrial or mechanical system (87.38%)
+
+Top-5 similarités :
+[OPEN  ] a photo of an industrial or mechanical system: 87.38%
+[OPEN  ] a photo of an unidentified object            : 5.45%
+[CLOSED] a photo of a car                             : 3.73%
+[CLOSED] a photo of a bicycle                         : 2.17%
+[CLOSED] a photo of a person                          : 1.15%
