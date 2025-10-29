@@ -1,10 +1,12 @@
-# 🧠 Démonstration de la Classification Zero-Shot pour la Détection Open-Set avec VLM (CLIP)
+# Démonstration de la Classification Zero-Shot pour la Détection Open-Set avec VLM (CLIP)
 
-## Contexte et problématique
+## Contexte et Problématique
 
-Ce projet a été réalisé dans le cadre d'une candidature pour l'offre de stage **"Open-Set Object Detection: challenging VLM to understand unknown objects & contexts"** du CEA LIST.
+Ce projet vise à explorer la **généralisation en Milieu Ouvert (Open-Set)**.
 
-L'enjeu de cette offre est de développer des systèmes capables de **caractériser des objets inconnus** (classes jamais vues) par une description textuelle.
+Traditionnellement, les systèmes de Deep Learning sont limités aux classes observées durant l'entraînement. L'enjeu est de développer des modèles robustes, capables de **détecter, localiser et caractériser des objets inconnus** par le biais de descriptions sémantiques.
+
+Nous démontrons ici la capacité d'un **Visual Language Model (VLM)** à simuler cette fonctionnalité essentielle : attribuer une **super-classe textuelle pertinente** à un objet n'appartenant à aucune classe étiquetée.
 
 Nous démontrons ici, via le Visual Language Model **CLIP**, la faisabilité de l'inférence en **Open-Set** : la capacité à attribuer la **super-classe textuelle** la plus pertinente à un objet n'appartenant à aucune des classes d'entraînement.
 
